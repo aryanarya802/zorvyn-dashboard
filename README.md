@@ -5,8 +5,7 @@
 FinanceIQ is a personal finance tracking dashboard built with React and TypeScript. It lets you record income and expenses, visualize spending trends with interactive charts, and gain insights into your financial habits — all wrapped in a polished, responsive UI with dark mode support and role-based access control.
 
 ## Live Preview
-
-_(placeholder URL)_
+(https://zorvyn-dashboard-five.vercel.app/)
 
 ## Feature Highlights
 
